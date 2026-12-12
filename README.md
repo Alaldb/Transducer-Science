@@ -1,14 +1,17 @@
-# Transducer Science – Group Dirac
+# Code of Fig. 8
 
-Code used to make the figures of the report *Parametric Resonance in an
-Electrodynamically Actuated Slider* (Transducer Science, University of Twente, 2026).
+Language: Python 3 (tested with Python 3.13, numpy, scipy, matplotlib).
 
-Each folder contains the scripts for one part of the report. The folder and
-script names give the figure numbers they produce, as numbered in the report.
+    pip install numpy scipy matplotlib
 
-| Folder | Content |
-|---|---|
-| `code_figs-2-9-10/` | Figs. 2, 9 and 10 |
+Run each script from this folder:
 
-The code is written in Python 3. See the README inside each folder for the
-requirements, the data files and how to run the scripts.
+    python fig8_config_ringdowns.py   # Fig. 8
+
+The script writes `output/config_ringdowns.pdf` and `.png`.
+
+## Data files (folder `data/`)
+
+| File | Content | Used by |
+|---|---|---|
+| `ringdown.csv` | Kinovea export of the configuration-test video (pull-pull, 3 Nov 2026), same file as in `code_figs-2-9-10/` | fig8 |

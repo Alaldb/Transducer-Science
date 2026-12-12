@@ -1,0 +1,11 @@
+photo,direction,force_N,displacement_mm
+1,loading,2.0,14.5
+2,loading,2.0,14.5
+3,loading,2.5,18.6
+4,loading,3.0,22.9
+5,unloading,2.5,17.7
+6,unloading,2.0,14.8
+7,unloading,1.5,12.4
+8,unloading,1.0,7.9
+9,unloading,0.5,3.8
+10,unloading,0.0,0.0
